@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.GameController">
+    <left>
+        <VBox spacing="8">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="Players" style="-fx-font-weight:bold; -fx-font-size:14"/>
+            <ListView fx:id="playersList" prefWidth="180" prefHeight="250"/>
+            <Label fx:id="turnLabel"/>
+            <HBox spacing="6">
+                <Button text="Roll Dice" onAction="#onRollDice" fx:id="rollButton"/>
+                <Button text="End Turn" onAction="#onEndTurn" fx:id="endTurnButton"/>
+            </HBox>
+            <Button text="Save Game" onAction="#onSave"/>
+        </VBox>
+    </left>
+
+    <center>
+        <VBox>
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+        </VBox>
+    </center>
+
+    <right>
+        <VBox spacing="8">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Label text="Space Details" style="-fx-font-weight:bold"/>
+            <TextArea fx:id="spaceDetails" editable="false" prefRowCount="8"/>
+            <HBox spacing="6">
+                <Button text="Buy Property" onAction="#onBuyProperty" fx:id="buyButton"/>
+                <Button text="Build House" onAction="#onBuildHouse" fx:id="buildHouseButton"/>
+                <Button text="Build Hotel" onAction="#onBuildHotel" fx:id="buildHotelButton"/>
+            </HBox>
+            <Label fx:id="rollLabel" wrapText="true"/>
+            <Label fx:id="locationLabel" wrapText="true"/>
+            <Label fx:id="statusLabel" wrapText="true"/>
+            <Label fx:id="purchaseLabel" wrapText="true"/>
+        </VBox>
+    </right>
+</BorderPane>
